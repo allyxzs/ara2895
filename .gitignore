@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Local data and exports (local-first agent)
+*.local.json
+exports/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
